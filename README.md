@@ -1,6 +1,6 @@
 # Games
 
-Four browser games in one page: **Garage to Galaxy**, **Tidewater Tycoon**, **Orbit Hop** and **Orbit Explorer**.
+Three browser games in one page: **Shore to Stars** (an idle tycoon, from a beach stand to a space empire), **Orbit Hop** and **Orbit Explorer**.
 
 Play: https://robonut5.github.io/Games/
 
