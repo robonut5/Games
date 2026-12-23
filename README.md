@@ -2,7 +2,7 @@
 
 Three browser games in one page: **Shore to Stars** (an idle tycoon, from a beach stand to a space empire), **Orbit Hop** and **Orbit Explorer**.
 
-The **Betas** menu has early versions of new features to try.
+The **Betas** menu has early versions to try. Right now: **Far Suns**, a bigger Orbit Explorer with solar systems, a star map and pilot levels.
 
 Play: https://robonut5.github.io/Games/
 
